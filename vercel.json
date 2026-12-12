@@ -1,0 +1,8 @@
+{
+  "buildCommand": "echo 'Static portfolio: no build required'",
+  "installCommand": "echo 'Static portfolio: no dependencies'",
+  "outputDirectory": ".",
+  "rewrites": [
+    { "source": "/(.*)", "destination": "/index.html" }
+  ]
+}
